@@ -1,0 +1,21 @@
+test/pi-extension.test.ts
+  s_14a25ffd48fcf0::t_757bf23611da15 239-368
+integrations/pi/index.ts
+  s_14a25ffd48fcf0::t_e060d768127ac8 124-173,305,319-321,324,326,338-339
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "16542e557a26532183ff65a9e875ebbb836b8605",
+  "prompts": {},
+  "sessions": {
+    "s_14a25ffd48fcf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ed54bd07-780e-4bbe-b302-c975462890f4",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "NoxOS Organization <service_account_group_703_268a1a0296724875c3a838ca44d1e0ef@noreply.gitlab.elches.dev>"
+    }
+  }
+}
