@@ -1,0 +1,90 @@
+AGENTS.md
+  h_90c9012edb413a 104,117
+README.md
+  h_90c9012edb413a 72,1385
+READMEs/README.ar-SA.md
+  h_90c9012edb413a 74,1247
+READMEs/README.bn-BD.md
+  h_90c9012edb413a 72,1260
+READMEs/README.cs-CZ.md
+  h_90c9012edb413a 72,1246
+READMEs/README.da-DK.md
+  h_90c9012edb413a 72,1254
+READMEs/README.de-DE.md
+  h_90c9012edb413a 72,1252
+READMEs/README.el-GR.md
+  h_90c9012edb413a 72,1246
+READMEs/README.es-ES.md
+  h_90c9012edb413a 72,1248
+READMEs/README.fi-FI.md
+  h_90c9012edb413a 72,1246
+READMEs/README.fr-FR.md
+  h_90c9012edb413a 72,1255
+READMEs/README.he-IL.md
+  h_90c9012edb413a 74,1247
+READMEs/README.hi-IN.md
+  h_90c9012edb413a 72,1261
+READMEs/README.hu-HU.md
+  h_90c9012edb413a 72,1244
+READMEs/README.id-ID.md
+  h_90c9012edb413a 72,1261
+READMEs/README.it-IT.md
+  h_90c9012edb413a 72,1254
+READMEs/README.ja-JP.md
+  h_90c9012edb413a 72,1260
+READMEs/README.ko-KR.md
+  h_90c9012edb413a 72,1259
+READMEs/README.nb-NO.md
+  h_90c9012edb413a 72,1252
+READMEs/README.nl-NL.md
+  h_90c9012edb413a 72,1248
+READMEs/README.pl-PL.md
+  h_90c9012edb413a 72,1244
+READMEs/README.pt-BR.md
+  h_90c9012edb413a 72,1252
+READMEs/README.pt-PT.md
+  h_90c9012edb413a 72,1248
+READMEs/README.ro-RO.md
+  h_90c9012edb413a 72,1240
+READMEs/README.ru-RU.md
+  h_90c9012edb413a 72,1246
+READMEs/README.sv-SE.md
+  h_90c9012edb413a 72,1254
+READMEs/README.th-TH.md
+  h_90c9012edb413a 72,1247
+READMEs/README.tl-PH.md
+  h_90c9012edb413a 72,1256
+READMEs/README.tr-TR.md
+  h_90c9012edb413a 72,1246
+READMEs/README.uk-UA.md
+  h_90c9012edb413a 72,1247
+READMEs/README.ur-PK.md
+  h_90c9012edb413a 74,1251
+READMEs/README.vi-VN.md
+  h_90c9012edb413a 72,1256
+READMEs/README.zh-CN.md
+  h_90c9012edb413a 72,1257
+READMEs/README.zh-TW.md
+  h_90c9012edb413a 72,1249
+assets/tags/light/stat-tests.svg
+  h_90c9012edb413a 1,3
+assets/tags/stat-tests.svg
+  h_90c9012edb413a 1,3
+integrations/pi/index.ts
+  h_90c9012edb413a 3,11,113-120,125,130-137,140,142,145-159,161-162,166,168-169,172-178,182-186,191-201,203-204,206-217,219-242,244-248,401
+scripts/docs-sync.state.json
+  h_90c9012edb413a 23
+test/pi-extension.test.ts
+  h_90c9012edb413a 253,326,333-437
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f418d4b58c165a04492f7c94d3b256e05ee1cdb2",
+  "prompts": {},
+  "humans": {
+    "h_90c9012edb413a": {
+      "author": "NoxOS Organization <service_account_group_703_268a1a0296724875c3a838ca44d1e0ef@noreply.gitlab.elches.dev>"
+    }
+  }
+}
