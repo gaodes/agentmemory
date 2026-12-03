@@ -1,0 +1,40 @@
+src/functions/remember.ts
+  s_cc0e660685ba9b::t_f691fea16042c1 104-109
+  s_715cc4ae5428a6::t_5bece3a30385b4 103,111
+test/remember-supersede-recall.test.ts
+  h_90c9012edb413a 1,25-38,40-41,104-106,118,125,131,136-137
+  s_715cc4ae5428a6::t_2328208d3772ef 3
+  s_715cc4ae5428a6::t_6b8354380c422a 53-83,85-89,108,128,132
+  s_715cc4ae5428a6::t_813c5d55fb34c7 84
+  s_715cc4ae5428a6::t_988ca6cb406468 39
+  s_cc0e660685ba9b::t_f72f27308453a3 42-52,90-103,107,109-117,119-124,126-127,129-130,133-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9b8f06959ce5c009555f9ed64b869c386fbf663e",
+  "prompts": {},
+  "humans": {
+    "h_90c9012edb413a": {
+      "author": "NoxOS Organization <service_account_group_703_268a1a0296724875c3a838ca44d1e0ef@noreply.gitlab.elches.dev>"
+    }
+  },
+  "sessions": {
+    "s_715cc4ae5428a6": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a239b5-1bd3-747b-bd1b-2c1fda04db8b",
+        "model": "glm-5.4"
+      },
+      "human_author": null
+    },
+    "s_cc0e660685ba9b": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a23865-ac47-77c3-b5eb-f65360210814",
+        "model": "glm-5.4"
+      },
+      "human_author": null
+    }
+  }
+}
