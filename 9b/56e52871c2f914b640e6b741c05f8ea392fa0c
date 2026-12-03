@@ -1,0 +1,95 @@
+AGENTS.md
+  s_cc0e660685ba9b::t_3da21181c01086 104,117
+README.md
+  s_cc0e660685ba9b::t_fbe77a7f099749 72,1385
+READMEs/README.ar-SA.md
+  s_cc0e660685ba9b::t_21bc0ec47795bf 74,1247
+READMEs/README.bn-BD.md
+  s_cc0e660685ba9b::t_fd9e0391009ec9 72,1260
+READMEs/README.cs-CZ.md
+  s_cc0e660685ba9b::t_86150c0ed45f39 72,1246
+READMEs/README.da-DK.md
+  s_cc0e660685ba9b::t_464af9f97cb305 72,1254
+READMEs/README.de-DE.md
+  s_cc0e660685ba9b::t_ed748add1987b6 72,1252
+READMEs/README.el-GR.md
+  s_cc0e660685ba9b::t_0f83e9dac676e0 72,1246
+READMEs/README.es-ES.md
+  s_cc0e660685ba9b::t_373add6f66b6c4 72,1248
+READMEs/README.fi-FI.md
+  s_cc0e660685ba9b::t_e598f3f4272d75 72,1246
+READMEs/README.fr-FR.md
+  s_cc0e660685ba9b::t_1fe9f8e485e2ee 72,1255
+READMEs/README.he-IL.md
+  s_cc0e660685ba9b::t_ef782040bc3f43 74,1247
+READMEs/README.hi-IN.md
+  s_cc0e660685ba9b::t_069cbafde1e819 72,1261
+READMEs/README.hu-HU.md
+  s_cc0e660685ba9b::t_d44edb4379be44 72,1244
+READMEs/README.id-ID.md
+  s_cc0e660685ba9b::t_2dbe5f16bd3d76 72,1261
+READMEs/README.it-IT.md
+  s_cc0e660685ba9b::t_d23fc90bc08597 72,1254
+READMEs/README.ja-JP.md
+  s_cc0e660685ba9b::t_4f39a0434cc96e 72,1260
+READMEs/README.ko-KR.md
+  s_cc0e660685ba9b::t_d5162cb0532231 72,1259
+READMEs/README.nb-NO.md
+  s_cc0e660685ba9b::t_9af8a1e6dde681 72,1252
+READMEs/README.nl-NL.md
+  s_cc0e660685ba9b::t_891616503706ad 72,1248
+READMEs/README.pl-PL.md
+  s_cc0e660685ba9b::t_b0f947f4591298 72,1244
+READMEs/README.pt-BR.md
+  s_cc0e660685ba9b::t_50b81ea1f20a0d 72,1252
+READMEs/README.pt-PT.md
+  s_cc0e660685ba9b::t_c6ca240b0dd64d 72,1248
+READMEs/README.ro-RO.md
+  s_cc0e660685ba9b::t_f5bd2d82511629 72,1240
+READMEs/README.ru-RU.md
+  s_cc0e660685ba9b::t_826b28bee6aeac 72,1246
+READMEs/README.sv-SE.md
+  s_cc0e660685ba9b::t_1346cf025671ba 72,1254
+READMEs/README.th-TH.md
+  s_cc0e660685ba9b::t_7a77c485dd284b 72,1247
+READMEs/README.tl-PH.md
+  s_cc0e660685ba9b::t_f57ec45d949c57 72,1256
+READMEs/README.tr-TR.md
+  s_cc0e660685ba9b::t_03dc1eb5a1231f 72,1246
+READMEs/README.uk-UA.md
+  s_cc0e660685ba9b::t_48cc1949f28b29 72,1247
+READMEs/README.ur-PK.md
+  s_cc0e660685ba9b::t_25c9f05f39cccd 74,1251
+READMEs/README.vi-VN.md
+  s_cc0e660685ba9b::t_e05915247f56d8 72,1256
+READMEs/README.zh-CN.md
+  s_cc0e660685ba9b::t_671e16a629382e 72,1257
+READMEs/README.zh-TW.md
+  s_cc0e660685ba9b::t_80da0e5a97ac19 72,1249
+assets/tags/light/stat-tests.svg
+  s_cc0e660685ba9b::t_11e642a01f4c2d 1,3
+assets/tags/stat-tests.svg
+  s_cc0e660685ba9b::t_c807df4e6478be 1,3
+integrations/pi/index.ts
+  s_cc0e660685ba9b::t_b51fe83f2be31f 3,11,113-120,125,130-137,140,142,145-159,161-162,166,168-169,172-178,182-186,191-201,203-204,206-217,219-242,244-248,401
+scripts/docs-sync.state.json
+  s_cc0e660685ba9b::t_3da01126c3b5d9 23
+test/pi-extension.test.ts
+  s_cc0e660685ba9b::t_6eb1668de48241 253,326,333-437
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9b56e52871c2f914b640e6b741c05f8ea392fa0c",
+  "prompts": {},
+  "sessions": {
+    "s_cc0e660685ba9b": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a23865-ac47-77c3-b5eb-f65360210814",
+        "model": "glm-5.4"
+      },
+      "human_author": "NoxOS Organization <service_account_group_703_268a1a0296724875c3a838ca44d1e0ef@noreply.gitlab.elches.dev>"
+    }
+  }
+}
