@@ -1,0 +1,30 @@
+test/remember-supersede-recall.test.ts
+  s_715cc4ae5428a6::t_2328208d3772ef 3
+  s_715cc4ae5428a6::t_813c5d55fb34c7 84
+  s_715cc4ae5428a6::t_988ca6cb406468 39
+  s_715cc4ae5428a6::t_6b8354380c422a 42,50,53-83,85-95,127,134
+  h_90c9012edb413a 1,25-38,40-41,43-49,51-52,96-126,128-133,135-137
+src/functions/remember.ts
+  s_715cc4ae5428a6::t_5bece3a30385b4 103-109,111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d1f60db658a09d708793413d70d8379e153ceaec",
+  "prompts": {},
+  "humans": {
+    "h_90c9012edb413a": {
+      "author": "NoxOS Organization <service_account_group_703_268a1a0296724875c3a838ca44d1e0ef@noreply.gitlab.elches.dev>"
+    }
+  },
+  "sessions": {
+    "s_715cc4ae5428a6": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a239b5-1bd3-747b-bd1b-2c1fda04db8b",
+        "model": "glm-5.4"
+      },
+      "human_author": null
+    }
+  }
+}
